@@ -461,6 +461,9 @@ function prepararPuntero() {
     };
     cont.addEventListener('pointerup', fin);
     cont.addEventListener('pointercancel', fin);
+    // En el móvil, el dedo sobre el material no desplaza la página (touch-action no basta en todos los navegadores)
+    cont.addEventListener('touchstart', e => { if (e.target.closest && e.target.closest('.coger')) e.preventDefault(); }, { passive: false });
+    cont.addEventListener('touchmove', e => { if (arrastre && arrastre.que !== 'banco') e.preventDefault(); }, { passive: false });
 
     // Teclado sobre los objetos del banco
     cont.addEventListener('keydown', e => {

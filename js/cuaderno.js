@@ -334,6 +334,8 @@ function prepararGrafica() {
     gs.addEventListener('pointermove', e => { if (asa && e.pointerId === asa.id) { mover(asa.q, aP(e) + asa.d); dibujarGrafica(); } });
     const fin = e => { if (asa && e.pointerId === asa.id) asa = null; };
     gs.addEventListener('pointerup', fin); gs.addEventListener('pointercancel', fin);
+    gs.addEventListener('touchstart', e => { if (e.target.closest && e.target.closest('[data-asa]')) e.preventDefault(); }, { passive: false });
+    gs.addEventListener('touchmove', e => { if (asa) e.preventDefault(); }, { passive: false });
     gs.addEventListener('keydown', e => {
         const g = e.target.closest('[data-asa]');
         if (!g) return;
