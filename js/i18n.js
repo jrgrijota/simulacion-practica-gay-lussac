@@ -1,7 +1,7 @@
 // Idioma de la interfaz. Español por defecto; con ?lang=en se muestra en inglés,
 // con ?lang=ca en catalán, con ?lang=eu en euskera y con ?lang=gl en gallego y con ?lang=va en valenciano (es lo que cargan
 // simulaciencia.es/en/, /ca/, /eu/, /gl/ y /va/). Las traducciones están en js/i18n-en.js,
-// js/i18n-ca.js, js/i18n-eu.js y js/i18n-gl.js, diccionarios «texto en español» → «texto traducido».
+// js/i18n-ca.js, js/i18n-eu.js, js/i18n-gl.js y js/i18n-va.js, diccionarios «texto en español» → «texto traducido».
 //
 //  · El HTML no se toca: al cargar, los textos (y los atributos title, placeholder,
 //    aria-label y alt) que coinciden exactamente con una clave se sustituyen.
@@ -19,7 +19,9 @@
   var dict = DICTS[lang] || {};
 
   function lookup(es) {
-    return Object.prototype.hasOwnProperty.call(dict, es) ? dict[es] : es;
+    if (Object.prototype.hasOwnProperty.call(dict, es)) return dict[es];
+    if (lang !== 'es') (window.__faltan = window.__faltan || new Set()).add(es);   // para las pruebas
+    return es;
   }
 
   function t(es, vars) {

@@ -165,7 +165,7 @@ function renderCrono() {
 }
 function renderManometro() {
     vaciar(capa.mano);
-    K.manometroDigital(capa.mano, { x: 150, lectura: E.pantalla.toFixed(1).replace('.', ','), bocaX: 236, estable: E.estable || E.parpadeo, rotulo: i18n.t('PRESIÓN ABSOLUTA') });
+    K.manometroDigital(capa.mano, { x: 150, lectura: i18n.num(E.pantalla, 1), bocaX: 236, estable: E.estable || E.parpadeo, rotulo: i18n.t('PRESIÓN ABSOLUTA') });
 }
 const NOMBRE_POT = ['apagada', 'baja', 'media', 'alta'];
 function renderPlaca() {

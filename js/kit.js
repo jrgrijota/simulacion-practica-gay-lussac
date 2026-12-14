@@ -358,16 +358,16 @@
     txt(gg, x0 + w - 66, y0 + 46, 'abs', { 'font-size': 10.5, 'font-weight': 650, fill: '#161d17' });
     if (o.estable) txt(gg, x0 + 31, y0 + 44, '●', { 'font-size': 9, fill: '#161d17' });
     txt(gg, x0 + 22, y0 + 96, o.rotulo || 'PRESIÓN ABSOLUTA', { 'font-size': 7.5, 'font-weight': 700, 'letter-spacing': 1.2, fill: '#c9d3db' });
-    txt(gg, x0 + w - 22, y0 + 96, '0 … 200,0 kPa', { 'font-size': 7.5, 'font-weight': 600, fill: '#c9d3db', 'text-anchor': 'end' });
+    txt(gg, x0 + w - 22, y0 + 96, i18n.t('0 … 200,0 kPa'), { 'font-size': 7.5, 'font-weight': 600, fill: '#c9d3db', 'text-anchor': 'end' });
     // teclas y datos
     [['ON', 0], ['CERO', 1]].forEach(function (q) {
       var bx = x0 + 16 + q[1] * 54;
       el('rect', { x: bx, y: y0 + 110, width: 46, height: 24, rx: 5, fill: '#aab4bc' }, gg);
       el('rect', { x: bx, y: y0 + 108, width: 46, height: 24, rx: 5, fill: 'url(#kEsmalte)', stroke: '#7c8a96', 'stroke-width': .8 }, gg);
-      txt(gg, bx + 23, y0 + 124.5, q[0], { 'font-size': 10.5, 'font-weight': 700, 'text-anchor': 'middle' });
+      txt(gg, bx + 23, y0 + 124.5, i18n.t(q[0]), { 'font-size': 10.5, 'font-weight': 700, 'text-anchor': 'middle' });
     });
-    txt(gg, x0 + w - 16, y0 + 119, 'd = 0,1 kPa', { 'font-size': 10, 'font-weight': 650, 'text-anchor': 'end', fill: '#3a4855' });
-    txt(gg, x0 + w - 16, y0 + 131, '± 0,2 kPa', { 'font-size': 9, 'text-anchor': 'end', fill: '#55616b' });
+    txt(gg, x0 + w - 16, y0 + 119, i18n.t('d = 0,1 kPa'), { 'font-size': 10, 'font-weight': 650, 'text-anchor': 'end', fill: '#3a4855' });
+    txt(gg, x0 + w - 16, y0 + 131, i18n.t('± 0,2 kPa'), { 'font-size': 9, 'text-anchor': 'end', fill: '#55616b' });
     // boca del sensor (arriba): racor de latón con espiga
     var bx = o.bocaX == null ? x + 70 : o.bocaX;
     el('rect', { x: bx - 11, y: y0 - 8, width: 22, height: 9, fill: 'url(#kLaton)', stroke: '#5a4411', 'stroke-width': .7 }, c);
