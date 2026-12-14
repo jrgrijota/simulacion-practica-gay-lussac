@@ -33,7 +33,7 @@ window.I18N_EU = {
     "Agua con hielo · 500 mL": "Ur izoztua · 500 mL",
     "TERMÓMETRO": "TERMOMETROA",
     "división 1 °C": "zatiketa 1 °C",
-    "TIEMPO × 10": "DENBORA · 10",
+    "TIEMPO · 10": "DENBORA · 10",
     "PRESIÓN ABSOLUTA": "PRESIO ABSOLUTUA",
     "0 … 200,0 kPa": "0 … 200,0 kPa",
     "CERO": "ZERO",

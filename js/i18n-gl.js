@@ -33,7 +33,7 @@ window.I18N_GL = {
     "Agua con hielo · 500 mL": "Auga con xeo · 500 mL",
     "TERMÓMETRO": "TERMÓMETRO",
     "división 1 °C": "división 1 °C",
-    "TIEMPO × 10": "TEMPO · 10",
+    "TIEMPO · 10": "TEMPO · 10",
     "PRESIÓN ABSOLUTA": "PRESIÓN ABSOLUTA",
     "0 … 200,0 kPa": "0 … 200,0 kPa",
     "CERO": "CERO",

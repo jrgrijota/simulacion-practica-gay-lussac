@@ -34,7 +34,7 @@ window.I18N_VA = {
   "Agua con hielo · 500 mL": "Aigua amb gel · 500 mL",
   "TERMÓMETRO": "TERMÒMETRE",
   "división 1 °C": "divisió 1 °C",
-  "TIEMPO × 10": "TEMPS · 10",
+  "TIEMPO · 10": "TEMPS · 10",
   "PRESIÓN ABSOLUTA": "PRESSIÓ ABSOLUTA",
   "0 … 200,0 kPa": "0 … 200,0 kPa",
   "CERO": "ZERO",

@@ -33,7 +33,7 @@ window.I18N_EN = {
     "Agua con hielo · 500 mL": "Ice water · 500 mL",
     "TERMÓMETRO": "THERMOMETER",
     "división 1 °C": "1 °C divisions",
-    "TIEMPO × 10": "TIME · 10",
+    "TIEMPO · 10": "TIME · 10",
     "PRESIÓN ABSOLUTA": "ABSOLUTE PRESSURE",
     "0 … 200,0 kPa": "0 … 200.0 kPa",
     "CERO": "ZERO",
