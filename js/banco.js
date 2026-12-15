@@ -161,11 +161,11 @@ function brida(p, x, yt) {
 function renderCrono() {
     vaciar(capa.crono);
     const s = Math.floor(E.tLab), mm = String(Math.floor(s / 60) % 100).padStart(2, '0'), ss = String(s % 60).padStart(2, '0');
-    K.crono(capa.crono, { x: 115, y: 290, t: mm + ':' + ss, pared: true, rotulo: i18n.t('TIEMPO × 10') });
+    K.crono(capa.crono, { x: 115, y: 290, t: mm + ':' + ss, pared: true, rotulo: i18n.t('TIEMPO · 10') });
 }
 function renderManometro() {
     vaciar(capa.mano);
-    K.manometroDigital(capa.mano, { x: 150, lectura: E.pantalla.toFixed(1).replace('.', ','), bocaX: 236, estable: E.estable || E.parpadeo, rotulo: i18n.t('PRESIÓN ABSOLUTA') });
+    K.manometroDigital(capa.mano, { x: 150, lectura: i18n.num(E.pantalla, 1), bocaX: 236, estable: E.estable || E.parpadeo, rotulo: i18n.t('PRESIÓN ABSOLUTA') });
 }
 const NOMBRE_POT = ['apagada', 'baja', 'media', 'alta'];
 function renderPlaca() {
