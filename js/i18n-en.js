@@ -41,7 +41,7 @@ window.I18N_EN = {
     "± 0,2 kPa": "± 0.2 kPa",
     "CALOR": "HEAT",
     "AGITAR": "STIR",
-    "VISTA AMPLIADA · 5": "MAGNIFIED VIEW · 5",
+    "VISTA AMPLIADA 5x": "MAGNIFIED VIEW 5x",
     "apagada": "off",
     "baja": "low",
     "media": "medium",

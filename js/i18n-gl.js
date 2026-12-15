@@ -41,7 +41,7 @@ window.I18N_GL = {
     "± 0,2 kPa": "± 0,2 kPa",
     "CALOR": "CALOR",
     "AGITAR": "AXITAR",
-    "VISTA AMPLIADA · 5": "VISTA AMPLIADA · 5",
+    "VISTA AMPLIADA 5x": "VISTA AMPLIADA · 5",
     "apagada": "apagada",
     "baja": "baixa",
     "media": "media",
