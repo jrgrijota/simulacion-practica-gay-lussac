@@ -1,11 +1,11 @@
 # Ley de Gay-Lussac — Simulación Interactiva
 
-> **Rediseño con estética de laboratorio (diciembre de 2026, en borrador).** La práctica ya no usa p5.js: el banco es SVG
+> **Rediseño con estética de laboratorio (diciembre de 2026).** La práctica ya no usa p5.js: el banco es SVG
 > (`js/banco.js`, material en `js/kit.js` y `js/lab/`), la física y los gestos están en `js/practica.js` y el guion y el
 > cuaderno, en `js/cuaderno.js`. Ya no hay elevador: el matraz queda fijo en la pinza y el baño se llena llevando la jarra
 > de agua con hielo al borde del vaso. Todo se maneja con gestos (arrastrar el ojo, tocar la llave, girar los mandos de la
-> placa, llevar la jarra) o con el teclado sobre cada objeto. De momento solo en español; el resto de este documento
-> describe la versión anterior y se actualizará con las traducciones.
+> placa, llevar la jarra) o con el teclado sobre cada objeto. Está en español, inglés, catalán, euskera, gallego, valenciano y
+> portugués de Brasil. El resto de este documento describe la versión anterior y está pendiente de actualizar.
 
 Práctica de laboratorio simulada para **Física y Química de 3.º de ESO**: el alumno encierra aire en
 un **matraz** cerrado con una **llave de tres vías**, lo mete en un baño de agua con hielo y lo calienta
