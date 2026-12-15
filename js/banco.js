@@ -128,7 +128,7 @@ function crearLienzo() {
 
     // ojo y vista ampliada
     capa.guia = K.g(svg);
-    K.lupa(svg, { x: LUPA.x, y: LUPA.y, r: LUPA.r, reticula: 'h', titulo: i18n.t('VISTA AMPLIADA ×5'), contenido: c => { capa.lupa = K.g(c); } });
+    K.lupa(svg, { x: LUPA.x, y: LUPA.y, r: LUPA.r, reticula: 'h', titulo: i18n.t('VISTA AMPLIADA · 5'), contenido: c => { capa.lupa = K.g(c); } });
     capa.ojo = K.g(svg);
     interactivo(capa.ojo, i18n.t('Altura del ojo frente al termómetro'), 'slider');
     capa.ojo.setAttribute('aria-orientation', 'vertical');

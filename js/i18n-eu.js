@@ -41,7 +41,7 @@ window.I18N_EU = {
     "± 0,2 kPa": "± 0,2 kPa",
     "CALOR": "BEROA",
     "AGITAR": "NAHASTU",
-    "VISTA AMPLIADA ×5": "IKUSPEGI HANDITUA · 5",
+    "VISTA AMPLIADA · 5": "IKUSPEGI HANDITUA · 5",
     "apagada": "itzalita",
     "baja": "baxua",
     "media": "ertaina",
