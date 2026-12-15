@@ -42,7 +42,7 @@ window.I18N_PT = {
     "± 0,2 kPa": "± 0,2 kPa",
     "CALOR": "CALOR",
     "AGITAR": "AGITAR",
-    "VISTA AMPLIADA · 5": "VISTA AMPLIADA · 5",
+    "VISTA AMPLIADA 5x": "VISTA AMPLIADA 5x",
     "apagada": "desligada",
     "baja": "baixa",
     "media": "média",

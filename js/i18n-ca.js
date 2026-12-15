@@ -41,7 +41,7 @@ window.I18N_CA = {
     "± 0,2 kPa": "± 0,2 kPa",
     "CALOR": "CALOR",
     "AGITAR": "AGITAR",
-    "VISTA AMPLIADA · 5": "VISTA AMPLIADA · 5",
+    "VISTA AMPLIADA 5x": "VISTA AMPLIADA 5x",
     "apagada": "apagada",
     "baja": "baixa",
     "media": "mitjana",
