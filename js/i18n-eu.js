@@ -10,6 +10,7 @@ window.I18N_EU = {
     "Paso a paso, con cuaderno que comprueba": "Urratsez urrats, egiaztatzen duen koadernoarekin",
     "Con guion en papel: la práctica no comprueba nada": "Paperezko gidoiarekin: praktikak ez du ezer egiaztatzen",
     "Curso": "Ikasturtea",
+    "ESO": "DBH",
     "Bachillerato": "Batxilergoa",
     "Bach.": "Batx.",
     "Montaje": "Muntaia",
