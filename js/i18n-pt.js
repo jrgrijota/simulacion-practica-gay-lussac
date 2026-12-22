@@ -11,6 +11,7 @@ window.I18N_PT = {
     "Paso a paso, con cuaderno que comprueba": "Passo a passo, com caderno que confere",
     "Con guion en papel: la práctica no comprueba nada": "Com roteiro em papel: a prática não confere nada",
     "Curso": "Etapa",
+    "ESO": "Ensino Fundamental",
     "Bachillerato": "Ensino Médio",
     "Bach.": "E. Médio",
     "Montaje": "Montagem",

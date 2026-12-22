@@ -450,7 +450,7 @@ function exportarCSV() {
     const sep = i18n.lang === 'en' ? ',' : ';';
     const v = k => { if (!CU.ok[k]) return ''; const m = String(CU.txt[k]).match(/-?\d+(?:[.,]\d+)?/); return m ? m[0] : ''; };
     const filas = [[i18n.t('Montaje'), i18n.t('Curso'), i18n.t('Medida'), 't (°C)', 'P (kPa)', 'T (K)', 'P/T (kPa/K)']];
-    MEDIDAS.forEach((m, k) => { const i = k + 1; filas.push([E.montaje.n, E.curso === 'bach' ? i18n.t('Bachillerato') : 'ESO', i18n.t(m.rotulo), v('t' + i), v('p' + i), v('k' + i), v('r' + i)]); });
+    MEDIDAS.forEach((m, k) => { const i = k + 1; filas.push([E.montaje.n, E.curso === 'bach' ? i18n.t('Bachillerato') : i18n.t('ESO'), i18n.t(m.rotulo), v('t' + i), v('p' + i), v('k' + i), v('r' + i)]); });
     filas.push([E.montaje.n, '', i18n.t('Corte de la recta con P = 0 (°C)'), CU.ceroOk ? CU.cero : '', '', '', '']);
     const texto = '﻿' + filas.map(f => f.map(c => `"${String(c).replace(/"/g, '""')}"`).join(sep)).join('\r\n');
     const a = document.createElement('a');
