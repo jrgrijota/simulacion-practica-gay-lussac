@@ -1,0 +1,85 @@
+/* Ley de Gay-Lussac: añadidos a la hoja común de las prácticas.
+   La hoja común está en el almacén (https://simulaciencia.es/simulacion-comun/v1/laboratorio/laboratorio.css)
+   y se carga antes; laboratorio-horizontal.css (móvil girado) se carga después. */
+/* ============================================================
+   Ley de Gay-Lussac: añadidos
+   ============================================================ */
+.cuerpo { position: relative; }
+.corto { display: none; }
+/* El aviso de estado va en el mueble, bajo las placas: arriba taparía la nuez del soporte */
+body.escritorio .estado { right: auto; left: 485px; top: 656px; transform: translateX(-50%); max-width: 640px; white-space: nowrap; }
+body.apilado .estado { position: static; align-self: center; max-width: 100%; }
+body.movil .estado { position: static; align-self: stretch; justify-content: center; text-align: center; min-height: 30px; max-width: none; }
+#lienzo .coger:focus-visible { outline: none; }
+#lienzo .pulso circle { transform-box: fill-box; transform-origin: center; animation: pulso 1.5s ease-out infinite; pointer-events: none; }
+@keyframes pulso { from { transform: scale(.82); opacity: .95; } to { transform: scale(1.3); opacity: 0; } }
+ol.proc.plegado { padding-top: 6px; }
+/* Tabla de medidas */
+.t3 .caja { width: 64px; height: 26px; }
+.t3 td { padding-top: 2px; padding-bottom: 2px; }
+.t3.gl .caja { width: 60px; padding: 0 5px; }
+.t3.gl th, .t3.gl td { padding-left: 2px; padding-right: 2px; }
+.t3.gl tbody th { text-align: left; padding-left: 14px; font-weight: 650; }
+.t3.gl thead th:first-child { padding-left: 14px; }
+.t3.gl td:last-child, .t3.gl th:last-child { padding-right: 12px; }
+.t3 td .caja.hecha { font-weight: 650; }
+.t3 tr.act th { color: var(--toque); }
+.nota-tabla { margin: 0; padding: 5px 14px; color: var(--suave); border-bottom: 1px solid var(--linea-fina); }
+.tecnico.pista { background: var(--hecha); border-bottom-color: var(--hecha-borde); color: var(--texto); }
+.tecnico.pista::before { content: "✎"; color: var(--suave); }
+.bloque { border-bottom: 1px solid var(--linea-fina); padding-bottom: 4px; }
+.bloque h3 { margin: 0; padding: 9px 14px 3px; font-size: 15px; font-weight: 700; color: var(--tinta); }
+.bloque .fila { border-bottom: 0; grid-template-columns: 1fr 78px 62px 18px; }
+.bloque .tecnico { border-top: 1px solid var(--bien-borde); border-bottom: 0; margin-top: 6px; }
+.bloque .tecnico.revisa { border-top-color: var(--ojo-borde); }
+.mini { margin: 2px 14px 0; }
+.mini svg { display: block; width: 100%; height: auto; }
+.otro .nota { margin: 0; }
+.opciones { display: flex; flex-direction: column; gap: 5px; padding: 4px 14px 6px; }
+.opcion { text-align: left; padding: 6px 10px; border: 1.5px solid var(--linea); border-radius: 8px; background: var(--blanco); color: var(--tinta); }
+.opcion:hover:not(:disabled) { border-color: var(--toque); }
+.opcion.acierto { border-color: var(--bien); background: var(--bien-fondo); color: var(--bien-texto); font-weight: 600; }
+.opcion.fallo { border-color: var(--ojo); background: var(--ojo-fondo); color: var(--ojo-texto); }
+.opcion:disabled { cursor: default; opacity: 1; }
+.montaje-libre { font-weight: 700; font-size: 19px; color: var(--tinta); }
+.res { line-height: 1.5; }
+/* Gráfica con la regla, por encima del banco */
+.velo { position: absolute; left: 12px; top: 12px; width: 946px; height: 692px; border-radius: 12px; background: rgba(20,32,43,.28); z-index: 20; }
+.sobre {
+    position: absolute; left: 70px; top: 48px; width: 830px; z-index: 21; background: #fcfdfd; color: #1e2b36; border: 1px solid #c9d3db; border-radius: 14px;
+    box-shadow: 0 18px 50px rgba(15,30,45,.35), 0 2px 6px rgba(15,30,45,.2); padding: 14px 16px 12px;
+    --toque: #005a80; --blanco: #fff; --toque-suave: #e4f1f7; --linea: #c9d3db; --tinta: #14202b;
+}
+.sobre h3 { margin: 0; font-size: 15px; letter-spacing: 1.3px; text-transform: uppercase; color: #14202b; }
+.sobre .cabs { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+.sobre svg { display: block; width: 100%; height: auto; user-select: none; -webkit-user-select: none; }
+.sobre svg .coger { cursor: ns-resize; touch-action: none; outline: none; }
+.sobre svg .foco { opacity: 0; pointer-events: none; }
+.sobre svg .coger:focus-visible .foco { opacity: 1; }
+.sobre .pie2 { display: flex; align-items: center; gap: 12px; margin-top: 8px; color: #3a4855; min-height: 40px; }
+.sobre .pie2 b { color: #14202b; }
+.sobre .pie2 .pega { color: #7a3b00; font-weight: 650; }
+.sobre .seg button:disabled { opacity: .4; cursor: default; }
+body.apilado .velo { position: fixed; inset: 0; width: auto; height: auto; border-radius: 0; background: rgba(15,25,35,.55); z-index: 40; }
+body.apilado .sobre { position: fixed; left: 8px; right: 8px; top: 50%; width: auto; transform: translateY(-50%); z-index: 41; max-height: 96vh; overflow: auto; padding: 10px; }
+body.apilado .sobre .pie2 { flex-wrap: wrap; }
+body.movil .sobre h3 { font-size: 13px; letter-spacing: .6px; }
+/* Móvil */
+body.movil .largo { display: none; }
+body.movil .corto { display: inline; }
+body.movil #lienzo svg { touch-action: pan-y; }
+body.movil .tactil .partes { align-self: stretch; }
+body.movil .tactil .partes button { flex: 1; min-height: 36px; }
+body.movil .tactil-fila .seg { flex: 1 1 100%; }
+body.movil .tactil-fila .seg button { flex: 1; min-height: 38px; padding: 4px 4px; }
+body.movil .cabecera h1 { flex: 1 1 100%; order: -1; }
+body.movil .t3.gl .caja { width: 100%; min-width: 46px; height: 34px; }
+body.movil .t3.gl tbody th, body.movil .t3.gl thead th:first-child { padding-left: 8px; }
+body.movil[data-pestana="guion"] #guion-plegado { display: none; }
+body.movil[data-pestana="cuaderno"] #guion { display: block; }
+body.movil[data-pestana="cuaderno"] #guion .cab-boton, body.movil[data-pestana="cuaderno"] #guion-cuerpo { display: none; }
+body.movil[data-pestana="cuaderno"] #guion-plegado { display: block !important; }
+body.fijo #select-montaje { background-image: none; padding-right: 12px; opacity: 1; }
+body.movil .tactil-fila .seg { flex: 3 1 0; }
+body.movil .tactil-fila .seg + .bot { flex: 1 1 0; }
+body.movil .tactil { gap: 6px; }
