@@ -109,7 +109,7 @@ window.I18N_GL = {
     "El agua ya pasa de {t} °C: el termostato no deja calentar más.": "A auga xa pasa de {t} °C: o termostato non deixa quentar máis.",
     "Placa apagada. Sigue caliente: el agua subirá un poco más.": "Placa apagada. Segue quente: a auga subirá un pouco máis.",
     "Calor: {p}": "Calor: {p}",
-    "Agitador girando: el imán remueve el agua y la temperatura se iguala.": "Axitador xirando: o ímán remexe a auga e a temperatura iguálase.",
+    "Agitador girando: el imán remueve el agua y la temperatura se iguala.": "Axitador xirando: o imán remexe a auga e a temperatura iguálase.",
     "Agitador parado.": "Axitador parado.",
     "Agitador girando": "Axitador xirando",
     "Agitador parado": "Axitador parado",
