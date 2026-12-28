@@ -81,7 +81,7 @@ window.I18N_EN = {
     "Hecho:": "Done:",
     "Revisa:": "Check:",
     "Tú escribes; el técnico revisa": "You write; the technician checks",
-    "Medida": "Measurement",
+    "Medida": "Reading",
     "Sala": "Room",
     "Hielo": "Ice",
     "Tu guion": "Your lab sheet",
