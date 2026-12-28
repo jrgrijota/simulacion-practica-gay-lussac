@@ -2,8 +2,8 @@
 // ============================================================
 //  Ley de Gay-Lussac · banco de laboratorio (dibujo en SVG)
 //  Escala única: 2 px = 1 mm, vista frontal, luz arriba a la
-//  izquierda, encimera en y = 552. El material sale de js/kit.js
-//  (boceto aprobado) y de la biblioteca (js/lab/).
+//  izquierda, encimera en y = 552. El material sale del kit del almacén común
+//  (boceto aprobado) y de la biblioteca (almacén: laboratorio/material/).
 // ============================================================
 
 const K = window.KIT;

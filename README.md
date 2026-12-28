@@ -1,7 +1,7 @@
 # Ley de Gay-Lussac — Simulación Interactiva
 
 > **Rediseño con estética de laboratorio (diciembre de 2026).** La práctica ya no usa p5.js: el banco es SVG
-> (`js/banco.js`, material en `js/kit.js` y `js/lab/`), la física y los gestos están en `js/practica.js` y el guion y el
+> (`js/banco.js`, material en el kit y la biblioteca del almacén común), la física y los gestos están en `js/practica.js` y el guion y el
 > cuaderno, en `js/cuaderno.js`. Ya no hay elevador: el matraz queda fijo en la pinza y el baño se llena llevando la jarra
 > de agua con hielo al borde del vaso. Todo se maneja con gestos (arrastrar el ojo, tocar la llave, girar los mandos de la
 > placa, llevar la jarra) o con el teclado sobre cada objeto. Está en español, inglés, catalán, euskera, gallego, valenciano y
@@ -92,4 +92,15 @@ Por ahora la interfaz solo está en español; las traducciones se harán con la 
 | `css/practica.css` | Estilos propios: pasos, cuaderno, gráfica con la regla, pregunta y botones de los instrumentos |
 | `js/montajes.js` | Los 12 montajes, las potencias de la placa y las medidas del nivel guiado |
 | `js/sketch.js` | Mesa de laboratorio, placa, baño, matraz, termómetro, manómetro, lupa, física, pasos y comprobaciones |
-| `js/i18n.js`, `js/i18n-en.js`, `js/i18n-ca.js`, `js/i18n-eu.js`, `js/i18n-gl.js` | Idioma de la interfaz (diccionarios pendientes) |
+| (almacén) `i18n.js`, `js/i18n-en.js`, `js/i18n-ca.js`, `js/i18n-eu.js`, `js/i18n-gl.js` | Idioma de la interfaz (diccionarios pendientes) |
+
+## Piezas comunes (almacén)
+
+Estas piezas no tienen copia en este repo: se cargan del almacén común [simulacion-comun](https://github.com/jrgrijota/simulacion-comun), así un arreglo se hace una sola vez para todas las prácticas.
+
+- `laboratorio/laboratorio.css`: hoja común de las prácticas. Después va `css/practica.css` (los añadidos de esta práctica) y, la última, `laboratorio/laboratorio-horizontal.css` (móvil girado).
+- `laboratorio/kit.js`: material común dibujado en SVG (degradados, lupa, manómetros, jeringa, llaves, placa, termómetro, gráfica…), cuando la práctica lo usa.
+- `laboratorio/material/*.js`: piezas de la biblioteca de material de laboratorio, cuando la práctica las usa.
+- `i18n.js` (motor de idiomas) y `estadisticas.js`.
+
+Todas en `https://simulaciencia.es/simulacion-comun/v1/`.
